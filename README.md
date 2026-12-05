@@ -7,18 +7,18 @@ Aplicar conceitos de Orientação a Objetos por meio dos exercícios passados du
 
 2. Sobre o personagem
 O personagem possui 6 atributos:
-    Ataque
-    Defesa
-    Carisma
-    Sabedoria
-    Furtividade
-    Inteligência
+    - Ataque
+    - Defesa
+    - Carisma
+    - Sabedoria
+    - Furtividade
+    - Inteligência
 
 E pertence a uma das seguintes raças:
-    Anão
-    Elfo
-    Humano
-    Orc
+    - Anão
+    - Elfo
+    - Humano
+    - Orc
 
 Possui um inventário de itens (equipáveis ou consumíveis) e magias (ataque ao contato ou de alcance, ou modificadoras de atributos)
 
